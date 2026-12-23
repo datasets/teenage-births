@@ -1,586 +1,586 @@
-region,region_code,year,births_per_1000_women_15_to_19
-World,WLD,1960,92.1
-World,WLD,1961,90.7
-World,WLD,1962,95.0
-World,WLD,1963,97.2
-World,WLD,1964,93.1
-World,WLD,1965,91.4
-World,WLD,1966,89.3
-World,WLD,1967,86.6
-World,WLD,1968,87.9
-World,WLD,1969,86.7
-World,WLD,1970,86.3
-World,WLD,1971,85.7
-World,WLD,1972,85.0
-World,WLD,1973,84.8
-World,WLD,1974,84.4
-World,WLD,1975,83.5
-World,WLD,1976,83.7
-World,WLD,1977,81.1
-World,WLD,1978,79.2
-World,WLD,1979,78.7
-World,WLD,1980,77.7
-World,WLD,1981,77.6
-World,WLD,1982,79.0
-World,WLD,1983,78.9
-World,WLD,1984,79.1
-World,WLD,1985,78.6
-World,WLD,1986,77.6
-World,WLD,1987,75.3
-World,WLD,1988,75.9
-World,WLD,1989,76.2
-World,WLD,1990,74.9
-World,WLD,1991,75.1
-World,WLD,1992,74.6
-World,WLD,1993,74.0
-World,WLD,1994,73.5
-World,WLD,1995,73.1
-World,WLD,1996,70.9
-World,WLD,1997,69.1
-World,WLD,1998,68.2
-World,WLD,1999,67.1
-World,WLD,2000,66.3
-World,WLD,2001,65.3
-World,WLD,2002,63.1
-World,WLD,2003,61.2
-World,WLD,2004,57.9
-World,WLD,2005,53.9
-World,WLD,2006,52.6
-World,WLD,2007,52.5
-World,WLD,2008,53.7
-World,WLD,2009,52.8
-World,WLD,2010,52.2
-World,WLD,2011,52.2
-World,WLD,2012,52.2
-World,WLD,2013,51.1
-World,WLD,2014,49.2
-World,WLD,2015,46.0
-World,WLD,2016,44.0
-World,WLD,2017,43.0
-World,WLD,2018,42.0
-World,WLD,2019,41.2
-World,WLD,2020,40.2
-World,WLD,2021,39.7
-World,WLD,2022,39.3
-World,WLD,2023,39.1
-World,WLD,2024,38.3
-Sub-Saharan Africa,SSF,1960,146.6
-Sub-Saharan Africa,SSF,1961,148.7
-Sub-Saharan Africa,SSF,1962,150.8
-Sub-Saharan Africa,SSF,1963,151.9
-Sub-Saharan Africa,SSF,1964,152.7
-Sub-Saharan Africa,SSF,1965,152.9
-Sub-Saharan Africa,SSF,1966,152.9
-Sub-Saharan Africa,SSF,1967,152.7
-Sub-Saharan Africa,SSF,1968,152.3
-Sub-Saharan Africa,SSF,1969,154.1
-Sub-Saharan Africa,SSF,1970,155.4
-Sub-Saharan Africa,SSF,1971,157.8
-Sub-Saharan Africa,SSF,1972,159.5
-Sub-Saharan Africa,SSF,1973,160.2
-Sub-Saharan Africa,SSF,1974,161.5
-Sub-Saharan Africa,SSF,1975,161.0
-Sub-Saharan Africa,SSF,1976,159.3
-Sub-Saharan Africa,SSF,1977,157.5
-Sub-Saharan Africa,SSF,1978,155.6
-Sub-Saharan Africa,SSF,1979,154.0
-Sub-Saharan Africa,SSF,1980,151.7
-Sub-Saharan Africa,SSF,1981,149.7
-Sub-Saharan Africa,SSF,1982,147.9
-Sub-Saharan Africa,SSF,1983,147.5
-Sub-Saharan Africa,SSF,1984,145.6
-Sub-Saharan Africa,SSF,1985,144.3
-Sub-Saharan Africa,SSF,1986,142.1
-Sub-Saharan Africa,SSF,1987,141.1
-Sub-Saharan Africa,SSF,1988,139.2
-Sub-Saharan Africa,SSF,1989,138.2
-Sub-Saharan Africa,SSF,1990,137.6
-Sub-Saharan Africa,SSF,1991,136.1
-Sub-Saharan Africa,SSF,1992,133.2
-Sub-Saharan Africa,SSF,1993,133.2
-Sub-Saharan Africa,SSF,1994,132.0
-Sub-Saharan Africa,SSF,1995,131.4
-Sub-Saharan Africa,SSF,1996,131.2
-Sub-Saharan Africa,SSF,1997,129.0
-Sub-Saharan Africa,SSF,1998,128.3
-Sub-Saharan Africa,SSF,1999,129.0
-Sub-Saharan Africa,SSF,2000,128.4
-Sub-Saharan Africa,SSF,2001,128.1
-Sub-Saharan Africa,SSF,2002,126.8
-Sub-Saharan Africa,SSF,2003,125.9
-Sub-Saharan Africa,SSF,2004,124.3
-Sub-Saharan Africa,SSF,2005,123.7
-Sub-Saharan Africa,SSF,2006,122.4
-Sub-Saharan Africa,SSF,2007,120.6
-Sub-Saharan Africa,SSF,2008,119.9
-Sub-Saharan Africa,SSF,2009,118.4
-Sub-Saharan Africa,SSF,2010,117.3
-Sub-Saharan Africa,SSF,2011,117.2
-Sub-Saharan Africa,SSF,2012,115.6
-Sub-Saharan Africa,SSF,2013,114.3
-Sub-Saharan Africa,SSF,2014,112.8
-Sub-Saharan Africa,SSF,2015,109.4
-Sub-Saharan Africa,SSF,2016,106.0
-Sub-Saharan Africa,SSF,2017,103.0
-Sub-Saharan Africa,SSF,2018,100.8
-Sub-Saharan Africa,SSF,2019,98.9
-Sub-Saharan Africa,SSF,2020,96.8
-Sub-Saharan Africa,SSF,2021,95.7
-Sub-Saharan Africa,SSF,2022,94.4
-Sub-Saharan Africa,SSF,2023,93.4
-Sub-Saharan Africa,SSF,2024,91.9
-Latin America and the Caribbean,LCN,1960,106.9
-Latin America and the Caribbean,LCN,1961,106.2
-Latin America and the Caribbean,LCN,1962,105.6
-Latin America and the Caribbean,LCN,1963,104.8
-Latin America and the Caribbean,LCN,1964,103.4
-Latin America and the Caribbean,LCN,1965,101.4
-Latin America and the Caribbean,LCN,1966,99.6
-Latin America and the Caribbean,LCN,1967,98.3
-Latin America and the Caribbean,LCN,1968,97.3
-Latin America and the Caribbean,LCN,1969,96.8
-Latin America and the Caribbean,LCN,1970,96.9
-Latin America and the Caribbean,LCN,1971,97.5
-Latin America and the Caribbean,LCN,1972,98.2
-Latin America and the Caribbean,LCN,1973,98.6
-Latin America and the Caribbean,LCN,1974,98.4
-Latin America and the Caribbean,LCN,1975,97.9
-Latin America and the Caribbean,LCN,1976,97.5
-Latin America and the Caribbean,LCN,1977,96.6
-Latin America and the Caribbean,LCN,1978,95.6
-Latin America and the Caribbean,LCN,1979,94.5
-Latin America and the Caribbean,LCN,1980,93.4
-Latin America and the Caribbean,LCN,1981,92.6
-Latin America and the Caribbean,LCN,1982,91.7
-Latin America and the Caribbean,LCN,1983,90.7
-Latin America and the Caribbean,LCN,1984,89.2
-Latin America and the Caribbean,LCN,1985,89.0
-Latin America and the Caribbean,LCN,1986,89.6
-Latin America and the Caribbean,LCN,1987,89.7
-Latin America and the Caribbean,LCN,1988,89.8
-Latin America and the Caribbean,LCN,1989,89.6
-Latin America and the Caribbean,LCN,1990,89.2
-Latin America and the Caribbean,LCN,1991,88.6
-Latin America and the Caribbean,LCN,1992,87.7
-Latin America and the Caribbean,LCN,1993,87.5
-Latin America and the Caribbean,LCN,1994,86.9
-Latin America and the Caribbean,LCN,1995,86.4
-Latin America and the Caribbean,LCN,1996,85.8
-Latin America and the Caribbean,LCN,1997,85.3
-Latin America and the Caribbean,LCN,1998,84.8
-Latin America and the Caribbean,LCN,1999,84.1
-Latin America and the Caribbean,LCN,2000,83.1
-Latin America and the Caribbean,LCN,2001,81.7
-Latin America and the Caribbean,LCN,2002,79.9
-Latin America and the Caribbean,LCN,2003,77.9
-Latin America and the Caribbean,LCN,2004,77.0
-Latin America and the Caribbean,LCN,2005,76.5
-Latin America and the Caribbean,LCN,2006,75.6
-Latin America and the Caribbean,LCN,2007,75.1
-Latin America and the Caribbean,LCN,2008,74.8
-Latin America and the Caribbean,LCN,2009,74.3
-Latin America and the Caribbean,LCN,2010,73.4
-Latin America and the Caribbean,LCN,2011,73.3
-Latin America and the Caribbean,LCN,2012,72.9
-Latin America and the Caribbean,LCN,2013,71.7
-Latin America and the Caribbean,LCN,2014,69.9
-Latin America and the Caribbean,LCN,2015,67.3
-Latin America and the Caribbean,LCN,2016,64.1
-Latin America and the Caribbean,LCN,2017,62.1
-Latin America and the Caribbean,LCN,2018,60.1
-Latin America and the Caribbean,LCN,2019,57.7
-Latin America and the Caribbean,LCN,2020,54.8
-Latin America and the Caribbean,LCN,2021,53.3
-Latin America and the Caribbean,LCN,2022,51.7
-Latin America and the Caribbean,LCN,2023,51.2
-Latin America and the Caribbean,LCN,2024,50.4
-South Asia,SAS,1960,158.2
-South Asia,SAS,1961,158.8
-South Asia,SAS,1962,159.3
-South Asia,SAS,1963,159.8
-South Asia,SAS,1964,159.6
-South Asia,SAS,1965,160.9
-South Asia,SAS,1966,161.3
-South Asia,SAS,1967,162.9
-South Asia,SAS,1968,162.7
-South Asia,SAS,1969,162.6
-South Asia,SAS,1970,162.5
-South Asia,SAS,1971,165.4
-South Asia,SAS,1972,167.5
-South Asia,SAS,1973,169.7
-South Asia,SAS,1974,167.8
-South Asia,SAS,1975,163.5
-South Asia,SAS,1976,162.2
-South Asia,SAS,1977,152.0
-South Asia,SAS,1978,152.3
-South Asia,SAS,1979,159.4
-South Asia,SAS,1980,160.8
-South Asia,SAS,1981,162.8
-South Asia,SAS,1982,162.9
-South Asia,SAS,1983,160.9
-South Asia,SAS,1984,161.0
-South Asia,SAS,1985,159.6
-South Asia,SAS,1986,156.5
-South Asia,SAS,1987,142.6
-South Asia,SAS,1988,146.4
-South Asia,SAS,1989,147.2
-South Asia,SAS,1990,140.9
-South Asia,SAS,1991,142.8
-South Asia,SAS,1992,141.8
-South Asia,SAS,1993,137.3
-South Asia,SAS,1994,137.4
-South Asia,SAS,1995,136.1
-South Asia,SAS,1996,128.6
-South Asia,SAS,1997,124.9
-South Asia,SAS,1998,124.9
-South Asia,SAS,1999,119.8
-South Asia,SAS,2000,117.7
-South Asia,SAS,2001,115.2
-South Asia,SAS,2002,108.6
-South Asia,SAS,2003,101.6
-South Asia,SAS,2004,89.5
-South Asia,SAS,2005,72.1
-South Asia,SAS,2006,64.0
-South Asia,SAS,2007,61.0
-South Asia,SAS,2008,62.0
-South Asia,SAS,2009,55.0
-South Asia,SAS,2010,50.6
-South Asia,SAS,2011,48.7
-South Asia,SAS,2012,47.6
-South Asia,SAS,2013,43.8
-South Asia,SAS,2014,37.2
-South Asia,SAS,2015,27.9
-South Asia,SAS,2016,24.6
-South Asia,SAS,2017,24.4
-South Asia,SAS,2018,24.1
-South Asia,SAS,2019,23.6
-South Asia,SAS,2020,23.3
-South Asia,SAS,2021,22.8
-South Asia,SAS,2022,22.4
-South Asia,SAS,2023,22.2
-South Asia,SAS,2024,21.0
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,1960,137.9
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,1961,136.4
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,1962,135.5
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,1963,134.4
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,1964,132.1
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,1965,129.6
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,1966,128.6
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,1967,125.6
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,1968,122.6
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,1969,119.6
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,1970,117.5
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,1971,116.9
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,1972,115.9
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,1973,114.0
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,1974,112.7
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,1975,111.8
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,1976,110.1
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,1977,108.8
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,1978,108.2
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,1979,107.5
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,1980,107.8
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,1981,106.5
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,1982,104.6
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,1983,103.0
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,1984,99.6
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,1985,97.5
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,1986,94.2
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,1987,91.0
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,1988,88.6
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,1989,85.7
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,1990,82.2
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,1991,79.4
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,1992,76.7
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,1993,74.6
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,1994,71.4
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,1995,67.4
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,1996,64.9
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,1997,62.6
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,1998,60.6
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,1999,59.3
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,2000,57.6
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,2001,55.5
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,2002,53.8
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,2003,53.3
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,2004,52.1
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,2005,51.3
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,2006,51.1
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,2007,51.0
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,2008,50.8
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,2009,50.6
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,2010,50.5
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,2011,49.4
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,2012,49.4
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,2013,49.2
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,2014,48.4
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,2015,47.4
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,2016,46.0
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,2017,45.3
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,2018,43.7
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,2019,42.4
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,2020,41.4
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,2021,40.3
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,2022,39.5
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,2023,38.8
-"Middle East, North Africa, Afghanistan and Pakistan",MEA,2024,37.8
-Europe and Central Asia,ECS,1960,43.1
-Europe and Central Asia,ECS,1961,41.7
-Europe and Central Asia,ECS,1962,37.9
-Europe and Central Asia,ECS,1963,36.1
-Europe and Central Asia,ECS,1964,35.2
-Europe and Central Asia,ECS,1965,36.3
-Europe and Central Asia,ECS,1966,38.5
-Europe and Central Asia,ECS,1967,40.0
-Europe and Central Asia,ECS,1968,41.1
-Europe and Central Asia,ECS,1969,41.2
-Europe and Central Asia,ECS,1970,41.1
-Europe and Central Asia,ECS,1971,41.8
-Europe and Central Asia,ECS,1972,41.8
-Europe and Central Asia,ECS,1973,41.6
-Europe and Central Asia,ECS,1974,42.2
-Europe and Central Asia,ECS,1975,41.3
-Europe and Central Asia,ECS,1976,40.9
-Europe and Central Asia,ECS,1977,40.4
-Europe and Central Asia,ECS,1978,40.4
-Europe and Central Asia,ECS,1979,40.6
-Europe and Central Asia,ECS,1980,40.9
-Europe and Central Asia,ECS,1981,39.8
-Europe and Central Asia,ECS,1982,39.2
-Europe and Central Asia,ECS,1983,38.5
-Europe and Central Asia,ECS,1984,37.8
-Europe and Central Asia,ECS,1985,37.1
-Europe and Central Asia,ECS,1986,36.6
-Europe and Central Asia,ECS,1987,36.1
-Europe and Central Asia,ECS,1988,35.9
-Europe and Central Asia,ECS,1989,35.7
-Europe and Central Asia,ECS,1990,37.0
-Europe and Central Asia,ECS,1991,37.4
-Europe and Central Asia,ECS,1992,36.3
-Europe and Central Asia,ECS,1993,35.6
-Europe and Central Asia,ECS,1994,34.9
-Europe and Central Asia,ECS,1995,33.1
-Europe and Central Asia,ECS,1996,31.1
-Europe and Central Asia,ECS,1997,29.5
-Europe and Central Asia,ECS,1998,28.1
-Europe and Central Asia,ECS,1999,26.4
-Europe and Central Asia,ECS,2000,24.9
-Europe and Central Asia,ECS,2001,23.7
-Europe and Central Asia,ECS,2002,23.0
-Europe and Central Asia,ECS,2003,22.6
-Europe and Central Asia,ECS,2004,22.6
-Europe and Central Asia,ECS,2005,22.4
-Europe and Central Asia,ECS,2006,22.4
-Europe and Central Asia,ECS,2007,22.5
-Europe and Central Asia,ECS,2008,23.1
-Europe and Central Asia,ECS,2009,23.1
-Europe and Central Asia,ECS,2010,22.1
-Europe and Central Asia,ECS,2011,21.5
-Europe and Central Asia,ECS,2012,21.2
-Europe and Central Asia,ECS,2013,20.3
-Europe and Central Asia,ECS,2014,19.8
-Europe and Central Asia,ECS,2015,18.6
-Europe and Central Asia,ECS,2016,17.4
-Europe and Central Asia,ECS,2017,15.7
-Europe and Central Asia,ECS,2018,14.6
-Europe and Central Asia,ECS,2019,13.7
-Europe and Central Asia,ECS,2020,12.7
-Europe and Central Asia,ECS,2021,12.4
-Europe and Central Asia,ECS,2022,11.9
-Europe and Central Asia,ECS,2023,11.7
-Europe and Central Asia,ECS,2024,11.3
-East Asia and Pacific,EAS,1960,59.8
-East Asia and Pacific,EAS,1961,54.8
-East Asia and Pacific,EAS,1962,70.1
-East Asia and Pacific,EAS,1963,79.6
-East Asia and Pacific,EAS,1964,70.9
-East Asia and Pacific,EAS,1965,67.2
-East Asia and Pacific,EAS,1966,61.1
-East Asia and Pacific,EAS,1967,53.6
-East Asia and Pacific,EAS,1968,57.5
-East Asia and Pacific,EAS,1969,53.9
-East Asia and Pacific,EAS,1970,52.5
-East Asia and Pacific,EAS,1971,48.6
-East Asia and Pacific,EAS,1972,45.0
-East Asia and Pacific,EAS,1973,42.7
-East Asia and Pacific,EAS,1974,40.7
-East Asia and Pacific,EAS,1975,38.7
-East Asia and Pacific,EAS,1976,38.4
-East Asia and Pacific,EAS,1977,35.6
-East Asia and Pacific,EAS,1978,31.8
-East Asia and Pacific,EAS,1979,29.0
-East Asia and Pacific,EAS,1980,27.7
-East Asia and Pacific,EAS,1981,29.6
-East Asia and Pacific,EAS,1982,34.6
-East Asia and Pacific,EAS,1983,35.0
-East Asia and Pacific,EAS,1984,35.9
-East Asia and Pacific,EAS,1985,35.2
-East Asia and Pacific,EAS,1986,34.6
-East Asia and Pacific,EAS,1987,35.4
-East Asia and Pacific,EAS,1988,34.3
-East Asia and Pacific,EAS,1989,33.3
-East Asia and Pacific,EAS,1990,30.7
-East Asia and Pacific,EAS,1991,28.2
-East Asia and Pacific,EAS,1992,26.5
-East Asia and Pacific,EAS,1993,24.9
-East Asia and Pacific,EAS,1994,22.3
-East Asia and Pacific,EAS,1995,22.4
-East Asia and Pacific,EAS,1996,21.1
-East Asia and Pacific,EAS,1997,19.9
-East Asia and Pacific,EAS,1998,18.3
-East Asia and Pacific,EAS,1999,18.7
-East Asia and Pacific,EAS,2000,18.6
-East Asia and Pacific,EAS,2001,18.3
-East Asia and Pacific,EAS,2002,17.9
-East Asia and Pacific,EAS,2003,17.7
-East Asia and Pacific,EAS,2004,16.8
-East Asia and Pacific,EAS,2005,17.0
-East Asia and Pacific,EAS,2006,18.5
-East Asia and Pacific,EAS,2007,19.3
-East Asia and Pacific,EAS,2008,21.0
-East Asia and Pacific,EAS,2009,22.2
-East Asia and Pacific,EAS,2010,23.0
-East Asia and Pacific,EAS,2011,23.2
-East Asia and Pacific,EAS,2012,23.8
-East Asia and Pacific,EAS,2013,23.4
-East Asia and Pacific,EAS,2014,23.0
-East Asia and Pacific,EAS,2015,21.9
-East Asia and Pacific,EAS,2016,21.0
-East Asia and Pacific,EAS,2017,19.9
-East Asia and Pacific,EAS,2018,18.2
-East Asia and Pacific,EAS,2019,17.3
-East Asia and Pacific,EAS,2020,15.9
-East Asia and Pacific,EAS,2021,15.2
-East Asia and Pacific,EAS,2022,14.8
-East Asia and Pacific,EAS,2023,14.6
-East Asia and Pacific,EAS,2024,14.3
-North America,NAC,1960,84.9
-North America,NAC,1961,83.9
-North America,NAC,1962,77.3
-North America,NAC,1963,71.0
-North America,NAC,1964,68.6
-North America,NAC,1965,68.8
-North America,NAC,1966,69.8
-North America,NAC,1967,66.4
-North America,NAC,1968,64.1
-North America,NAC,1969,63.4
-North America,NAC,1970,64.4
-North America,NAC,1971,61.9
-North America,NAC,1972,59.5
-North America,NAC,1973,57.4
-North America,NAC,1974,56.0
-North America,NAC,1975,54.2
-North America,NAC,1976,51.9
-North America,NAC,1977,51.8
-North America,NAC,1978,50.6
-North America,NAC,1979,51.3
-North America,NAC,1980,52.0
-North America,NAC,1981,51.5
-North America,NAC,1982,51.6
-North America,NAC,1983,50.4
-North America,NAC,1984,49.2
-North America,NAC,1985,48.7
-North America,NAC,1986,47.8
-North America,NAC,1987,48.5
-North America,NAC,1988,51.4
-North America,NAC,1989,55.4
-North America,NAC,1990,57.8
-North America,NAC,1991,58.0
-North America,NAC,1992,56.3
-North America,NAC,1993,54.9
-North America,NAC,1994,53.7
-North America,NAC,1995,51.8
-North America,NAC,1996,49.6
-North America,NAC,1997,47.8
-North America,NAC,1998,47.0
-North America,NAC,1999,45.8
-North America,NAC,2000,44.6
-North America,NAC,2001,42.2
-North America,NAC,2002,40.0
-North America,NAC,2003,38.5
-North America,NAC,2004,37.7
-North America,NAC,2005,37.0
-North America,NAC,2006,37.8
-North America,NAC,2007,38.3
-North America,NAC,2008,37.6
-North America,NAC,2009,35.9
-North America,NAC,2010,32.8
-North America,NAC,2011,29.9
-North America,NAC,2012,27.8
-North America,NAC,2013,25.1
-North America,NAC,2014,22.9
-North America,NAC,2015,20.9
-North America,NAC,2016,19.1
-North America,NAC,2017,17.5
-North America,NAC,2018,16.2
-North America,NAC,2019,15.3
-North America,NAC,2020,13.9
-North America,NAC,2021,13.0
-North America,NAC,2022,12.9
-North America,NAC,2023,12.4
-North America,NAC,2024,11.7
-European Union,EUU,1960,33.1
-European Union,EUU,1961,33.2
-European Union,EUU,1962,32.0
-European Union,EUU,1963,31.7
-European Union,EUU,1964,31.1
-European Union,EUU,1965,32.2
-European Union,EUU,1966,34.4
-European Union,EUU,1967,36.6
-European Union,EUU,1968,37.3
-European Union,EUU,1969,37.4
-European Union,EUU,1970,36.6
-European Union,EUU,1971,37.0
-European Union,EUU,1972,36.5
-European Union,EUU,1973,36.0
-European Union,EUU,1974,36.9
-European Union,EUU,1975,36.1
-European Union,EUU,1976,35.3
-European Union,EUU,1977,34.1
-European Union,EUU,1978,32.7
-European Union,EUU,1979,31.3
-European Union,EUU,1980,30.6
-European Union,EUU,1981,28.9
-European Union,EUU,1982,28.0
-European Union,EUU,1983,26.4
-European Union,EUU,1984,25.4
-European Union,EUU,1985,24.5
-European Union,EUU,1986,24.3
-European Union,EUU,1987,23.9
-European Union,EUU,1988,23.3
-European Union,EUU,1989,21.9
-European Union,EUU,1990,21.9
-European Union,EUU,1991,21.5
-European Union,EUU,1992,20.6
-European Union,EUU,1993,19.7
-European Union,EUU,1994,18.2
-European Union,EUU,1995,16.6
-European Union,EUU,1996,15.9
-European Union,EUU,1997,15.2
-European Union,EUU,1998,15.0
-European Union,EUU,1999,15.1
-European Union,EUU,2000,15.1
-European Union,EUU,2001,14.6
-European Union,EUU,2002,14.1
-European Union,EUU,2003,13.8
-European Union,EUU,2004,13.7
-European Union,EUU,2005,13.5
-European Union,EUU,2006,13.5
-European Union,EUU,2007,13.5
-European Union,EUU,2008,14.0
-European Union,EUU,2009,13.5
-European Union,EUU,2010,12.7
-European Union,EUU,2011,11.8
-European Union,EUU,2012,11.5
-European Union,EUU,2013,10.8
-European Union,EUU,2014,10.5
-European Union,EUU,2015,10.1
-European Union,EUU,2016,10.0
-European Union,EUU,2017,9.5
-European Union,EUU,2018,8.9
-European Union,EUU,2019,8.4
-European Union,EUU,2020,7.8
-European Union,EUU,2021,7.2
-European Union,EUU,2022,6.8
-European Union,EUU,2023,6.7
-European Union,EUU,2024,6.5
+region,region_code,year,births_per_1000_women_15_to_19,projection
+World,WLD,1960,92.1,no
+World,WLD,1961,90.7,no
+World,WLD,1962,95.0,no
+World,WLD,1963,97.2,no
+World,WLD,1964,93.1,no
+World,WLD,1965,91.4,no
+World,WLD,1966,89.3,no
+World,WLD,1967,86.6,no
+World,WLD,1968,87.9,no
+World,WLD,1969,86.7,no
+World,WLD,1970,86.3,no
+World,WLD,1971,85.7,no
+World,WLD,1972,85.0,no
+World,WLD,1973,84.8,no
+World,WLD,1974,84.4,no
+World,WLD,1975,83.5,no
+World,WLD,1976,83.7,no
+World,WLD,1977,81.1,no
+World,WLD,1978,79.2,no
+World,WLD,1979,78.7,no
+World,WLD,1980,77.7,no
+World,WLD,1981,77.6,no
+World,WLD,1982,79.0,no
+World,WLD,1983,78.9,no
+World,WLD,1984,79.1,no
+World,WLD,1985,78.6,no
+World,WLD,1986,77.6,no
+World,WLD,1987,75.3,no
+World,WLD,1988,75.9,no
+World,WLD,1989,76.2,no
+World,WLD,1990,74.9,no
+World,WLD,1991,75.1,no
+World,WLD,1992,74.6,no
+World,WLD,1993,74.0,no
+World,WLD,1994,73.5,no
+World,WLD,1995,73.1,no
+World,WLD,1996,70.9,no
+World,WLD,1997,69.1,no
+World,WLD,1998,68.2,no
+World,WLD,1999,67.1,no
+World,WLD,2000,66.3,no
+World,WLD,2001,65.3,no
+World,WLD,2002,63.1,no
+World,WLD,2003,61.2,no
+World,WLD,2004,57.9,no
+World,WLD,2005,53.9,no
+World,WLD,2006,52.6,no
+World,WLD,2007,52.5,no
+World,WLD,2008,53.7,no
+World,WLD,2009,52.8,no
+World,WLD,2010,52.2,no
+World,WLD,2011,52.2,no
+World,WLD,2012,52.2,no
+World,WLD,2013,51.1,no
+World,WLD,2014,49.2,no
+World,WLD,2015,46.0,no
+World,WLD,2016,44.0,no
+World,WLD,2017,43.0,no
+World,WLD,2018,42.0,no
+World,WLD,2019,41.2,no
+World,WLD,2020,40.2,no
+World,WLD,2021,39.7,no
+World,WLD,2022,39.3,no
+World,WLD,2023,39.1,no
+World,WLD,2024,38.3,yes
+Sub-Saharan Africa,SSF,1960,146.6,no
+Sub-Saharan Africa,SSF,1961,148.7,no
+Sub-Saharan Africa,SSF,1962,150.8,no
+Sub-Saharan Africa,SSF,1963,151.9,no
+Sub-Saharan Africa,SSF,1964,152.7,no
+Sub-Saharan Africa,SSF,1965,152.9,no
+Sub-Saharan Africa,SSF,1966,152.9,no
+Sub-Saharan Africa,SSF,1967,152.7,no
+Sub-Saharan Africa,SSF,1968,152.3,no
+Sub-Saharan Africa,SSF,1969,154.1,no
+Sub-Saharan Africa,SSF,1970,155.4,no
+Sub-Saharan Africa,SSF,1971,157.8,no
+Sub-Saharan Africa,SSF,1972,159.5,no
+Sub-Saharan Africa,SSF,1973,160.2,no
+Sub-Saharan Africa,SSF,1974,161.5,no
+Sub-Saharan Africa,SSF,1975,161.0,no
+Sub-Saharan Africa,SSF,1976,159.3,no
+Sub-Saharan Africa,SSF,1977,157.5,no
+Sub-Saharan Africa,SSF,1978,155.6,no
+Sub-Saharan Africa,SSF,1979,154.0,no
+Sub-Saharan Africa,SSF,1980,151.7,no
+Sub-Saharan Africa,SSF,1981,149.7,no
+Sub-Saharan Africa,SSF,1982,147.9,no
+Sub-Saharan Africa,SSF,1983,147.5,no
+Sub-Saharan Africa,SSF,1984,145.6,no
+Sub-Saharan Africa,SSF,1985,144.3,no
+Sub-Saharan Africa,SSF,1986,142.1,no
+Sub-Saharan Africa,SSF,1987,141.1,no
+Sub-Saharan Africa,SSF,1988,139.2,no
+Sub-Saharan Africa,SSF,1989,138.2,no
+Sub-Saharan Africa,SSF,1990,137.6,no
+Sub-Saharan Africa,SSF,1991,136.1,no
+Sub-Saharan Africa,SSF,1992,133.2,no
+Sub-Saharan Africa,SSF,1993,133.2,no
+Sub-Saharan Africa,SSF,1994,132.0,no
+Sub-Saharan Africa,SSF,1995,131.4,no
+Sub-Saharan Africa,SSF,1996,131.2,no
+Sub-Saharan Africa,SSF,1997,129.0,no
+Sub-Saharan Africa,SSF,1998,128.3,no
+Sub-Saharan Africa,SSF,1999,129.0,no
+Sub-Saharan Africa,SSF,2000,128.4,no
+Sub-Saharan Africa,SSF,2001,128.1,no
+Sub-Saharan Africa,SSF,2002,126.8,no
+Sub-Saharan Africa,SSF,2003,125.9,no
+Sub-Saharan Africa,SSF,2004,124.3,no
+Sub-Saharan Africa,SSF,2005,123.7,no
+Sub-Saharan Africa,SSF,2006,122.4,no
+Sub-Saharan Africa,SSF,2007,120.6,no
+Sub-Saharan Africa,SSF,2008,119.9,no
+Sub-Saharan Africa,SSF,2009,118.4,no
+Sub-Saharan Africa,SSF,2010,117.3,no
+Sub-Saharan Africa,SSF,2011,117.2,no
+Sub-Saharan Africa,SSF,2012,115.6,no
+Sub-Saharan Africa,SSF,2013,114.3,no
+Sub-Saharan Africa,SSF,2014,112.8,no
+Sub-Saharan Africa,SSF,2015,109.4,no
+Sub-Saharan Africa,SSF,2016,106.0,no
+Sub-Saharan Africa,SSF,2017,103.0,no
+Sub-Saharan Africa,SSF,2018,100.8,no
+Sub-Saharan Africa,SSF,2019,98.9,no
+Sub-Saharan Africa,SSF,2020,96.8,no
+Sub-Saharan Africa,SSF,2021,95.7,no
+Sub-Saharan Africa,SSF,2022,94.4,no
+Sub-Saharan Africa,SSF,2023,93.4,no
+Sub-Saharan Africa,SSF,2024,91.9,yes
+Latin America and the Caribbean,LCN,1960,106.9,no
+Latin America and the Caribbean,LCN,1961,106.2,no
+Latin America and the Caribbean,LCN,1962,105.6,no
+Latin America and the Caribbean,LCN,1963,104.8,no
+Latin America and the Caribbean,LCN,1964,103.4,no
+Latin America and the Caribbean,LCN,1965,101.4,no
+Latin America and the Caribbean,LCN,1966,99.6,no
+Latin America and the Caribbean,LCN,1967,98.3,no
+Latin America and the Caribbean,LCN,1968,97.3,no
+Latin America and the Caribbean,LCN,1969,96.8,no
+Latin America and the Caribbean,LCN,1970,96.9,no
+Latin America and the Caribbean,LCN,1971,97.5,no
+Latin America and the Caribbean,LCN,1972,98.2,no
+Latin America and the Caribbean,LCN,1973,98.6,no
+Latin America and the Caribbean,LCN,1974,98.4,no
+Latin America and the Caribbean,LCN,1975,97.9,no
+Latin America and the Caribbean,LCN,1976,97.5,no
+Latin America and the Caribbean,LCN,1977,96.6,no
+Latin America and the Caribbean,LCN,1978,95.6,no
+Latin America and the Caribbean,LCN,1979,94.5,no
+Latin America and the Caribbean,LCN,1980,93.4,no
+Latin America and the Caribbean,LCN,1981,92.6,no
+Latin America and the Caribbean,LCN,1982,91.7,no
+Latin America and the Caribbean,LCN,1983,90.7,no
+Latin America and the Caribbean,LCN,1984,89.2,no
+Latin America and the Caribbean,LCN,1985,89.0,no
+Latin America and the Caribbean,LCN,1986,89.6,no
+Latin America and the Caribbean,LCN,1987,89.7,no
+Latin America and the Caribbean,LCN,1988,89.8,no
+Latin America and the Caribbean,LCN,1989,89.6,no
+Latin America and the Caribbean,LCN,1990,89.2,no
+Latin America and the Caribbean,LCN,1991,88.6,no
+Latin America and the Caribbean,LCN,1992,87.7,no
+Latin America and the Caribbean,LCN,1993,87.5,no
+Latin America and the Caribbean,LCN,1994,86.9,no
+Latin America and the Caribbean,LCN,1995,86.4,no
+Latin America and the Caribbean,LCN,1996,85.8,no
+Latin America and the Caribbean,LCN,1997,85.3,no
+Latin America and the Caribbean,LCN,1998,84.8,no
+Latin America and the Caribbean,LCN,1999,84.1,no
+Latin America and the Caribbean,LCN,2000,83.1,no
+Latin America and the Caribbean,LCN,2001,81.7,no
+Latin America and the Caribbean,LCN,2002,79.9,no
+Latin America and the Caribbean,LCN,2003,77.9,no
+Latin America and the Caribbean,LCN,2004,77.0,no
+Latin America and the Caribbean,LCN,2005,76.5,no
+Latin America and the Caribbean,LCN,2006,75.6,no
+Latin America and the Caribbean,LCN,2007,75.1,no
+Latin America and the Caribbean,LCN,2008,74.8,no
+Latin America and the Caribbean,LCN,2009,74.3,no
+Latin America and the Caribbean,LCN,2010,73.4,no
+Latin America and the Caribbean,LCN,2011,73.3,no
+Latin America and the Caribbean,LCN,2012,72.9,no
+Latin America and the Caribbean,LCN,2013,71.7,no
+Latin America and the Caribbean,LCN,2014,69.9,no
+Latin America and the Caribbean,LCN,2015,67.3,no
+Latin America and the Caribbean,LCN,2016,64.1,no
+Latin America and the Caribbean,LCN,2017,62.1,no
+Latin America and the Caribbean,LCN,2018,60.1,no
+Latin America and the Caribbean,LCN,2019,57.7,no
+Latin America and the Caribbean,LCN,2020,54.8,no
+Latin America and the Caribbean,LCN,2021,53.3,no
+Latin America and the Caribbean,LCN,2022,51.7,no
+Latin America and the Caribbean,LCN,2023,51.2,no
+Latin America and the Caribbean,LCN,2024,50.4,yes
+South Asia,SAS,1960,158.2,no
+South Asia,SAS,1961,158.8,no
+South Asia,SAS,1962,159.3,no
+South Asia,SAS,1963,159.8,no
+South Asia,SAS,1964,159.6,no
+South Asia,SAS,1965,160.9,no
+South Asia,SAS,1966,161.3,no
+South Asia,SAS,1967,162.9,no
+South Asia,SAS,1968,162.7,no
+South Asia,SAS,1969,162.6,no
+South Asia,SAS,1970,162.5,no
+South Asia,SAS,1971,165.4,no
+South Asia,SAS,1972,167.5,no
+South Asia,SAS,1973,169.7,no
+South Asia,SAS,1974,167.8,no
+South Asia,SAS,1975,163.5,no
+South Asia,SAS,1976,162.2,no
+South Asia,SAS,1977,152.0,no
+South Asia,SAS,1978,152.3,no
+South Asia,SAS,1979,159.4,no
+South Asia,SAS,1980,160.8,no
+South Asia,SAS,1981,162.8,no
+South Asia,SAS,1982,162.9,no
+South Asia,SAS,1983,160.9,no
+South Asia,SAS,1984,161.0,no
+South Asia,SAS,1985,159.6,no
+South Asia,SAS,1986,156.5,no
+South Asia,SAS,1987,142.6,no
+South Asia,SAS,1988,146.4,no
+South Asia,SAS,1989,147.2,no
+South Asia,SAS,1990,140.9,no
+South Asia,SAS,1991,142.8,no
+South Asia,SAS,1992,141.8,no
+South Asia,SAS,1993,137.3,no
+South Asia,SAS,1994,137.4,no
+South Asia,SAS,1995,136.1,no
+South Asia,SAS,1996,128.6,no
+South Asia,SAS,1997,124.9,no
+South Asia,SAS,1998,124.9,no
+South Asia,SAS,1999,119.8,no
+South Asia,SAS,2000,117.7,no
+South Asia,SAS,2001,115.2,no
+South Asia,SAS,2002,108.6,no
+South Asia,SAS,2003,101.6,no
+South Asia,SAS,2004,89.5,no
+South Asia,SAS,2005,72.1,no
+South Asia,SAS,2006,64.0,no
+South Asia,SAS,2007,61.0,no
+South Asia,SAS,2008,62.0,no
+South Asia,SAS,2009,55.0,no
+South Asia,SAS,2010,50.6,no
+South Asia,SAS,2011,48.7,no
+South Asia,SAS,2012,47.6,no
+South Asia,SAS,2013,43.8,no
+South Asia,SAS,2014,37.2,no
+South Asia,SAS,2015,27.9,no
+South Asia,SAS,2016,24.6,no
+South Asia,SAS,2017,24.4,no
+South Asia,SAS,2018,24.1,no
+South Asia,SAS,2019,23.6,no
+South Asia,SAS,2020,23.3,no
+South Asia,SAS,2021,22.8,no
+South Asia,SAS,2022,22.4,no
+South Asia,SAS,2023,22.2,no
+South Asia,SAS,2024,21.0,yes
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,1960,137.9,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,1961,136.4,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,1962,135.5,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,1963,134.4,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,1964,132.1,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,1965,129.6,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,1966,128.6,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,1967,125.6,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,1968,122.6,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,1969,119.6,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,1970,117.5,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,1971,116.9,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,1972,115.9,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,1973,114.0,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,1974,112.7,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,1975,111.8,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,1976,110.1,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,1977,108.8,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,1978,108.2,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,1979,107.5,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,1980,107.8,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,1981,106.5,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,1982,104.6,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,1983,103.0,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,1984,99.6,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,1985,97.5,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,1986,94.2,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,1987,91.0,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,1988,88.6,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,1989,85.7,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,1990,82.2,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,1991,79.4,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,1992,76.7,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,1993,74.6,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,1994,71.4,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,1995,67.4,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,1996,64.9,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,1997,62.6,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,1998,60.6,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,1999,59.3,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2000,57.6,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2001,55.5,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2002,53.8,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2003,53.3,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2004,52.1,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2005,51.3,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2006,51.1,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2007,51.0,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2008,50.8,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2009,50.6,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2010,50.5,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2011,49.4,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2012,49.4,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2013,49.2,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2014,48.4,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2015,47.4,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2016,46.0,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2017,45.3,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2018,43.7,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2019,42.4,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2020,41.4,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2021,40.3,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2022,39.5,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2023,38.8,no
+"Middle East, North Africa, Afghanistan and Pakistan",MEA,2024,37.8,yes
+Europe and Central Asia,ECS,1960,43.1,no
+Europe and Central Asia,ECS,1961,41.7,no
+Europe and Central Asia,ECS,1962,37.9,no
+Europe and Central Asia,ECS,1963,36.1,no
+Europe and Central Asia,ECS,1964,35.2,no
+Europe and Central Asia,ECS,1965,36.3,no
+Europe and Central Asia,ECS,1966,38.5,no
+Europe and Central Asia,ECS,1967,40.0,no
+Europe and Central Asia,ECS,1968,41.1,no
+Europe and Central Asia,ECS,1969,41.2,no
+Europe and Central Asia,ECS,1970,41.1,no
+Europe and Central Asia,ECS,1971,41.8,no
+Europe and Central Asia,ECS,1972,41.8,no
+Europe and Central Asia,ECS,1973,41.6,no
+Europe and Central Asia,ECS,1974,42.2,no
+Europe and Central Asia,ECS,1975,41.3,no
+Europe and Central Asia,ECS,1976,40.9,no
+Europe and Central Asia,ECS,1977,40.4,no
+Europe and Central Asia,ECS,1978,40.4,no
+Europe and Central Asia,ECS,1979,40.6,no
+Europe and Central Asia,ECS,1980,40.9,no
+Europe and Central Asia,ECS,1981,39.8,no
+Europe and Central Asia,ECS,1982,39.2,no
+Europe and Central Asia,ECS,1983,38.5,no
+Europe and Central Asia,ECS,1984,37.8,no
+Europe and Central Asia,ECS,1985,37.1,no
+Europe and Central Asia,ECS,1986,36.6,no
+Europe and Central Asia,ECS,1987,36.1,no
+Europe and Central Asia,ECS,1988,35.9,no
+Europe and Central Asia,ECS,1989,35.7,no
+Europe and Central Asia,ECS,1990,37.0,no
+Europe and Central Asia,ECS,1991,37.4,no
+Europe and Central Asia,ECS,1992,36.3,no
+Europe and Central Asia,ECS,1993,35.6,no
+Europe and Central Asia,ECS,1994,34.9,no
+Europe and Central Asia,ECS,1995,33.1,no
+Europe and Central Asia,ECS,1996,31.1,no
+Europe and Central Asia,ECS,1997,29.5,no
+Europe and Central Asia,ECS,1998,28.1,no
+Europe and Central Asia,ECS,1999,26.4,no
+Europe and Central Asia,ECS,2000,24.9,no
+Europe and Central Asia,ECS,2001,23.7,no
+Europe and Central Asia,ECS,2002,23.0,no
+Europe and Central Asia,ECS,2003,22.6,no
+Europe and Central Asia,ECS,2004,22.6,no
+Europe and Central Asia,ECS,2005,22.4,no
+Europe and Central Asia,ECS,2006,22.4,no
+Europe and Central Asia,ECS,2007,22.5,no
+Europe and Central Asia,ECS,2008,23.1,no
+Europe and Central Asia,ECS,2009,23.1,no
+Europe and Central Asia,ECS,2010,22.1,no
+Europe and Central Asia,ECS,2011,21.5,no
+Europe and Central Asia,ECS,2012,21.2,no
+Europe and Central Asia,ECS,2013,20.3,no
+Europe and Central Asia,ECS,2014,19.8,no
+Europe and Central Asia,ECS,2015,18.6,no
+Europe and Central Asia,ECS,2016,17.4,no
+Europe and Central Asia,ECS,2017,15.7,no
+Europe and Central Asia,ECS,2018,14.6,no
+Europe and Central Asia,ECS,2019,13.7,no
+Europe and Central Asia,ECS,2020,12.7,no
+Europe and Central Asia,ECS,2021,12.4,no
+Europe and Central Asia,ECS,2022,11.9,no
+Europe and Central Asia,ECS,2023,11.7,no
+Europe and Central Asia,ECS,2024,11.3,yes
+East Asia and Pacific,EAS,1960,59.8,no
+East Asia and Pacific,EAS,1961,54.8,no
+East Asia and Pacific,EAS,1962,70.1,no
+East Asia and Pacific,EAS,1963,79.6,no
+East Asia and Pacific,EAS,1964,70.9,no
+East Asia and Pacific,EAS,1965,67.2,no
+East Asia and Pacific,EAS,1966,61.1,no
+East Asia and Pacific,EAS,1967,53.6,no
+East Asia and Pacific,EAS,1968,57.5,no
+East Asia and Pacific,EAS,1969,53.9,no
+East Asia and Pacific,EAS,1970,52.5,no
+East Asia and Pacific,EAS,1971,48.6,no
+East Asia and Pacific,EAS,1972,45.0,no
+East Asia and Pacific,EAS,1973,42.7,no
+East Asia and Pacific,EAS,1974,40.7,no
+East Asia and Pacific,EAS,1975,38.7,no
+East Asia and Pacific,EAS,1976,38.4,no
+East Asia and Pacific,EAS,1977,35.6,no
+East Asia and Pacific,EAS,1978,31.8,no
+East Asia and Pacific,EAS,1979,29.0,no
+East Asia and Pacific,EAS,1980,27.7,no
+East Asia and Pacific,EAS,1981,29.6,no
+East Asia and Pacific,EAS,1982,34.6,no
+East Asia and Pacific,EAS,1983,35.0,no
+East Asia and Pacific,EAS,1984,35.9,no
+East Asia and Pacific,EAS,1985,35.2,no
+East Asia and Pacific,EAS,1986,34.6,no
+East Asia and Pacific,EAS,1987,35.4,no
+East Asia and Pacific,EAS,1988,34.3,no
+East Asia and Pacific,EAS,1989,33.3,no
+East Asia and Pacific,EAS,1990,30.7,no
+East Asia and Pacific,EAS,1991,28.2,no
+East Asia and Pacific,EAS,1992,26.5,no
+East Asia and Pacific,EAS,1993,24.9,no
+East Asia and Pacific,EAS,1994,22.3,no
+East Asia and Pacific,EAS,1995,22.4,no
+East Asia and Pacific,EAS,1996,21.1,no
+East Asia and Pacific,EAS,1997,19.9,no
+East Asia and Pacific,EAS,1998,18.3,no
+East Asia and Pacific,EAS,1999,18.7,no
+East Asia and Pacific,EAS,2000,18.6,no
+East Asia and Pacific,EAS,2001,18.3,no
+East Asia and Pacific,EAS,2002,17.9,no
+East Asia and Pacific,EAS,2003,17.7,no
+East Asia and Pacific,EAS,2004,16.8,no
+East Asia and Pacific,EAS,2005,17.0,no
+East Asia and Pacific,EAS,2006,18.5,no
+East Asia and Pacific,EAS,2007,19.3,no
+East Asia and Pacific,EAS,2008,21.0,no
+East Asia and Pacific,EAS,2009,22.2,no
+East Asia and Pacific,EAS,2010,23.0,no
+East Asia and Pacific,EAS,2011,23.2,no
+East Asia and Pacific,EAS,2012,23.8,no
+East Asia and Pacific,EAS,2013,23.4,no
+East Asia and Pacific,EAS,2014,23.0,no
+East Asia and Pacific,EAS,2015,21.9,no
+East Asia and Pacific,EAS,2016,21.0,no
+East Asia and Pacific,EAS,2017,19.9,no
+East Asia and Pacific,EAS,2018,18.2,no
+East Asia and Pacific,EAS,2019,17.3,no
+East Asia and Pacific,EAS,2020,15.9,no
+East Asia and Pacific,EAS,2021,15.2,no
+East Asia and Pacific,EAS,2022,14.8,no
+East Asia and Pacific,EAS,2023,14.6,no
+East Asia and Pacific,EAS,2024,14.3,yes
+North America,NAC,1960,84.9,no
+North America,NAC,1961,83.9,no
+North America,NAC,1962,77.3,no
+North America,NAC,1963,71.0,no
+North America,NAC,1964,68.6,no
+North America,NAC,1965,68.8,no
+North America,NAC,1966,69.8,no
+North America,NAC,1967,66.4,no
+North America,NAC,1968,64.1,no
+North America,NAC,1969,63.4,no
+North America,NAC,1970,64.4,no
+North America,NAC,1971,61.9,no
+North America,NAC,1972,59.5,no
+North America,NAC,1973,57.4,no
+North America,NAC,1974,56.0,no
+North America,NAC,1975,54.2,no
+North America,NAC,1976,51.9,no
+North America,NAC,1977,51.8,no
+North America,NAC,1978,50.6,no
+North America,NAC,1979,51.3,no
+North America,NAC,1980,52.0,no
+North America,NAC,1981,51.5,no
+North America,NAC,1982,51.6,no
+North America,NAC,1983,50.4,no
+North America,NAC,1984,49.2,no
+North America,NAC,1985,48.7,no
+North America,NAC,1986,47.8,no
+North America,NAC,1987,48.5,no
+North America,NAC,1988,51.4,no
+North America,NAC,1989,55.4,no
+North America,NAC,1990,57.8,no
+North America,NAC,1991,58.0,no
+North America,NAC,1992,56.3,no
+North America,NAC,1993,54.9,no
+North America,NAC,1994,53.7,no
+North America,NAC,1995,51.8,no
+North America,NAC,1996,49.6,no
+North America,NAC,1997,47.8,no
+North America,NAC,1998,47.0,no
+North America,NAC,1999,45.8,no
+North America,NAC,2000,44.6,no
+North America,NAC,2001,42.2,no
+North America,NAC,2002,40.0,no
+North America,NAC,2003,38.5,no
+North America,NAC,2004,37.7,no
+North America,NAC,2005,37.0,no
+North America,NAC,2006,37.8,no
+North America,NAC,2007,38.3,no
+North America,NAC,2008,37.6,no
+North America,NAC,2009,35.9,no
+North America,NAC,2010,32.8,no
+North America,NAC,2011,29.9,no
+North America,NAC,2012,27.8,no
+North America,NAC,2013,25.1,no
+North America,NAC,2014,22.9,no
+North America,NAC,2015,20.9,no
+North America,NAC,2016,19.1,no
+North America,NAC,2017,17.5,no
+North America,NAC,2018,16.2,no
+North America,NAC,2019,15.3,no
+North America,NAC,2020,13.9,no
+North America,NAC,2021,13.0,no
+North America,NAC,2022,12.9,no
+North America,NAC,2023,12.4,no
+North America,NAC,2024,11.7,yes
+European Union,EUU,1960,33.1,no
+European Union,EUU,1961,33.2,no
+European Union,EUU,1962,32.0,no
+European Union,EUU,1963,31.7,no
+European Union,EUU,1964,31.1,no
+European Union,EUU,1965,32.2,no
+European Union,EUU,1966,34.4,no
+European Union,EUU,1967,36.6,no
+European Union,EUU,1968,37.3,no
+European Union,EUU,1969,37.4,no
+European Union,EUU,1970,36.6,no
+European Union,EUU,1971,37.0,no
+European Union,EUU,1972,36.5,no
+European Union,EUU,1973,36.0,no
+European Union,EUU,1974,36.9,no
+European Union,EUU,1975,36.1,no
+European Union,EUU,1976,35.3,no
+European Union,EUU,1977,34.1,no
+European Union,EUU,1978,32.7,no
+European Union,EUU,1979,31.3,no
+European Union,EUU,1980,30.6,no
+European Union,EUU,1981,28.9,no
+European Union,EUU,1982,28.0,no
+European Union,EUU,1983,26.4,no
+European Union,EUU,1984,25.4,no
+European Union,EUU,1985,24.5,no
+European Union,EUU,1986,24.3,no
+European Union,EUU,1987,23.9,no
+European Union,EUU,1988,23.3,no
+European Union,EUU,1989,21.9,no
+European Union,EUU,1990,21.9,no
+European Union,EUU,1991,21.5,no
+European Union,EUU,1992,20.6,no
+European Union,EUU,1993,19.7,no
+European Union,EUU,1994,18.2,no
+European Union,EUU,1995,16.6,no
+European Union,EUU,1996,15.9,no
+European Union,EUU,1997,15.2,no
+European Union,EUU,1998,15.0,no
+European Union,EUU,1999,15.1,no
+European Union,EUU,2000,15.1,no
+European Union,EUU,2001,14.6,no
+European Union,EUU,2002,14.1,no
+European Union,EUU,2003,13.8,no
+European Union,EUU,2004,13.7,no
+European Union,EUU,2005,13.5,no
+European Union,EUU,2006,13.5,no
+European Union,EUU,2007,13.5,no
+European Union,EUU,2008,14.0,no
+European Union,EUU,2009,13.5,no
+European Union,EUU,2010,12.7,no
+European Union,EUU,2011,11.8,no
+European Union,EUU,2012,11.5,no
+European Union,EUU,2013,10.8,no
+European Union,EUU,2014,10.5,no
+European Union,EUU,2015,10.1,no
+European Union,EUU,2016,10.0,no
+European Union,EUU,2017,9.5,no
+European Union,EUU,2018,8.9,no
+European Union,EUU,2019,8.4,no
+European Union,EUU,2020,7.8,no
+European Union,EUU,2021,7.2,no
+European Union,EUU,2022,6.8,no
+European Union,EUU,2023,6.7,no
+European Union,EUU,2024,6.5,yes

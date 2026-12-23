@@ -22,6 +22,7 @@ def stop(msg):
 info = {c["id"]: c for c in json.load(open(ROOT / "archive" / "countries.json"))}
 region = lambda c: info[c]["region"]["value"].strip()
 real = {c for c in info if region(c) != "Aggregates"}
+LAST_ESTIMATE = 2023  # World Population Prospects 2024: later years are the UN's projections. Move this on when a new edition is loaded.
 rate = {}
 for r in json.load(open(ROOT / "archive" / "rates.json")):
     key = (r["id"], r["year"])
@@ -40,6 +41,7 @@ if len(have & real) < 215:
 for c in have:
     if any((c, y) not in rate for y in range(first, last + 1)):
         stop(f"{c} has a gap")
+projected = lambda y: "yes" if y > LAST_ESTIMATE else "no"
 name = lambda c: NAMES.get(c, info[c]["name"])
 
 
@@ -51,7 +53,7 @@ def write(file, head, rows):
     print(file, len(rows))
 
 
-write("teenage-births.csv", ["country", "country_code", "region", "year", "births_per_1000_women_15_to_19"],
-      [[name(c), c, region(c).replace("&", "and").replace("  ", " "), y, f"{rate[c, y]:.1f}"] for c in sorted(have & real, key=name) for y in range(first, last + 1)])
-write("regions.csv", ["region", "region_code", "year", "births_per_1000_women_15_to_19"],
-      [[n, c, y, f"{rate[c, y]:.1f}"] for c, n in GROUPS.items() for y in range(first, last + 1)])
+write("teenage-births.csv", ["country", "country_code", "region", "year", "births_per_1000_women_15_to_19", "projection"],
+      [[name(c), c, region(c).replace("&", "and").replace("  ", " ").replace("and Caribbean", "and the Caribbean"), y, f"{rate[c, y]:.1f}", projected(y)] for c in sorted(have & real, key=name) for y in range(first, last + 1)])
+write("regions.csv", ["region", "region_code", "year", "births_per_1000_women_15_to_19", "projection"],
+      [[n, c, y, f"{rate[c, y]:.1f}", projected(y)] for c, n in GROUPS.items() for y in range(first, last + 1)])

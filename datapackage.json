@@ -1,7 +1,7 @@
 {
   "name": "teenage-births",
   "title": "Teenage Birth Rate by Country",
-  "description": "Births per 1,000 women aged 15 to 19 in 217 countries and territories, every year since 1960. The world's rate was 38 in 2024, down from 66 in 2000.",
+  "description": "Births per 1,000 women aged 15 to 19 in 217 countries and territories, every year since 1960. The world's rate was about 39 in 2023, down from 66 in 2000.",
   "keywords": [
     "teenage birth rate",
     "teen pregnancy rate by country",
@@ -91,6 +91,18 @@
               "minimum": 0,
               "maximum": 300
             }
+          },
+          {
+            "name": "projection",
+            "type": "string",
+            "description": "yes for years after 2023, which are the UN's projections; no for its estimates.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "yes",
+                "no"
+              ]
+            }
           }
         ],
         "primaryKey": [
@@ -141,6 +153,18 @@
               "minimum": 0,
               "maximum": 300
             }
+          },
+          {
+            "name": "projection",
+            "type": "string",
+            "description": "yes for years after 2023, which are the UN's projections; no for its estimates.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "yes",
+                "no"
+              ]
+            }
           }
         ],
         "primaryKey": [
@@ -153,8 +177,8 @@
   "views": [
     {
       "name": "by-region",
-      "title": "Teenage births have fallen by about four in ten worldwide since 2000, to 38 per 1,000 women aged 15 to 19",
-      "description": "Births in a year per 1,000 women aged 15 to 19, since 1960. In 2000 the world's rate was 66. Africa south of the Sahara is still at 92. UN estimates; the newest years are the least certain.",
+      "title": "The world's teenage birth rate has fallen by about four in ten since 2000, to 39 births per 1,000 women aged 15 to 19",
+      "description": "Births in a year per 1,000 women aged 15 to 19, from 1960 to 2023. In 2000 the world's rate was 66. Africa south of the Sahara was still at 93 in 2023. UN estimates; the newest years are the least certain.",
       "resources": [
         "regions"
       ],
@@ -169,6 +193,9 @@
           {
             "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
             "as": "yr"
+          },
+          {
+            "filter": "datum.yr <= 2023"
           },
           {
             "calculate": "toNumber(datum.births_per_1000_women_15_to_19)",
@@ -281,8 +308,8 @@
     },
     {
       "name": "largest-countries",
-      "title": "In the United States the rate fell from 48 to 12 per 1,000 between 2000 and 2024. In Nigeria it fell from 134 to 84",
-      "description": "Births in a year per 1,000 women aged 15 to 19 in the 20 countries with the most people: 2000 (light) and 2024 (dark). India's own survey for 2019–21 found 43, far above the UN's estimate shown here.",
+      "title": "In the United States the rate fell from 48 to 13 per 1,000 between 2000 and 2023. In Nigeria it fell from 134 to 86",
+      "description": "Births in a year per 1,000 women aged 15 to 19 in the 20 countries with the most people: 2000 (light) and 2023 (dark). UN estimates. Sources differ on India: its health survey for 2019–21 found 43, while its registration system had 11 in 2020.",
       "resources": [
         "by-country"
       ],
@@ -296,6 +323,9 @@
           {
             "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
             "as": "yr"
+          },
+          {
+            "filter": "datum.yr <= 2023"
           },
           {
             "calculate": "toNumber(datum.births_per_1000_women_15_to_19)",
@@ -456,7 +486,7 @@
                 },
                 {
                   "field": "b",
-                  "title": "2024",
+                  "title": "2023",
                   "format": ".1f"
                 }
               ]

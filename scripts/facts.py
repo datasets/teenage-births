@@ -14,9 +14,9 @@ def load(name, key):
 
 
 C, R = load("teenage-births.csv", "country"), load("regions.csv", "region")
-new = max(R["World"])
+new = 2023  # last estimated year; 2024 is a projection
 for n, v in R.items():
-    print(n, {y: v[y] for y in (1960, 1980, 2000, 2010, 2020, new)})
+    print(n, {y: v[y] for y in (1960, 1980, 2000, 2010, 2020, new, 2024)})
 print("world, change since 2000: %.0f%%" % (100 * (R["World"][new] / R["World"][2000] - 1)))
 top = sorted(((v[new], n) for n, v in C.items()), reverse=True)
 print(len(C), "places;", sum(x > 100 for x, _ in top), "above 100:", [n for x, n in top if x > 100])
