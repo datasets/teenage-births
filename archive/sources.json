@@ -1,0 +1,21 @@
+{
+  "retrieved": "2026-12-23",
+  "userAgent": "datahub-commons-refresh/1.0 (+https://github.com/datasets)",
+  "note": "rates.json keeps the code, name, year and value of each row that has a value; countries.json is as served",
+  "files": [
+    {
+      "name": "rates.json",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SP.ADO.TFRT?format=json&per_page=30000",
+      "bytes": 4308767,
+      "sha256": "776521cdd9a04cb594bdbd728e20f7c6c880f32936519f750146adafba86109f",
+      "updatedByWorldBank": "2026-12-16"
+    },
+    {
+      "name": "countries.json",
+      "url": "https://api.worldbank.org/v2/country?format=json&per_page=500",
+      "bytes": 113954,
+      "sha256": "ba006d57b1fb243ff5a6d13a9fd1283e0a758ab6750cc4159eebbd454a98b462",
+      "updatedByWorldBank": ""
+    }
+  ]
+}

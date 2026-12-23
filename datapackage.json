@@ -1,0 +1,507 @@
+{
+  "name": "teenage-births",
+  "title": "Teenage Birth Rate by Country",
+  "description": "Births per 1,000 women aged 15 to 19 in 217 countries and territories, every year since 1960. The world's rate was 38 in 2024, down from 66 in 2000.",
+  "keywords": [
+    "teenage birth rate",
+    "teen pregnancy rate by country",
+    "adolescent fertility rate",
+    "teenage mothers",
+    "adolescent birth rate",
+    "world population prospects",
+    "reproductive health"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "sources": [
+    {
+      "title": "World Bank, World Development Indicators, SP.ADO.TFRT",
+      "path": "https://data.worldbank.org/indicator/SP.ADO.TFRT"
+    },
+    {
+      "title": "United Nations Population Division, World Population Prospects",
+      "path": "https://population.un.org/wpp/"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "annual",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 1100,
+    "gate": {
+      "minRows": 585,
+      "maxKeyLoss": 0,
+      "dateField": "year"
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "path": "data/teenage-births.csv",
+      "name": "by-country",
+      "title": "Births per 1,000 women aged 15 to 19, by country and year",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or territory.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "Three-letter country code.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "World Bank region.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Calendar year.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "births_per_1000_women_15_to_19",
+            "type": "number",
+            "description": "Births in the year for every 1,000 women aged 15 to 19.",
+            "constraints": {
+              "required": true,
+              "minimum": 0,
+              "maximum": 300
+            }
+          }
+        ],
+        "primaryKey": [
+          "country_code",
+          "year"
+        ]
+      }
+    },
+    {
+      "path": "data/regions.csv",
+      "name": "regions",
+      "title": "The same for the world and eight regions",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "region",
+            "type": "string",
+            "description": "World, World Bank region or European Union.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "region_code",
+            "type": "string",
+            "description": "World Bank code.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Calendar year.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "births_per_1000_women_15_to_19",
+            "type": "number",
+            "description": "Births in the year for every 1,000 women aged 15 to 19.",
+            "constraints": {
+              "required": true,
+              "minimum": 0,
+              "maximum": 300
+            }
+          }
+        ],
+        "primaryKey": [
+          "region_code",
+          "year"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "by-region",
+      "title": "Teenage births have fallen by about four in ten worldwide since 2000, to 38 per 1,000 women aged 15 to 19",
+      "description": "Births in a year per 1,000 women aged 15 to 19, since 1960. In 2000 the world's rate was 66. Africa south of the Sahara is still at 92. UN estimates; the newest years are the least certain.",
+      "resources": [
+        "regions"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 380,
+        "padding": {
+          "right": 150
+        },
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "calculate": "toNumber(datum.births_per_1000_women_15_to_19)",
+            "as": "v"
+          },
+          {
+            "filter": {
+              "field": "region",
+              "oneOf": [
+                "Sub-Saharan Africa",
+                "Latin America and the Caribbean",
+                "World",
+                "European Union"
+              ]
+            }
+          },
+          {
+            "calculate": "datum.region === 'Latin America and the Caribbean' ? 'Latin America' : datum.region",
+            "as": "place"
+          },
+          {
+            "joinaggregate": [
+              {
+                "op": "max",
+                "field": "yr",
+                "as": "last"
+              }
+            ]
+          },
+          {
+            "calculate": "datum.place + ' ' + format(datum.v, '.0f')",
+            "as": "lab"
+          }
+        ],
+        "encoding": {
+          "x": {
+            "field": "yr",
+            "type": "quantitative",
+            "title": null,
+            "scale": {
+              "domainMin": 1960,
+              "nice": false,
+              "zero": false
+            },
+            "axis": {
+              "format": "d",
+              "tickCount": 7,
+              "grid": false
+            }
+          },
+          "y": {
+            "field": "v",
+            "type": "quantitative",
+            "title": "Births per 1,000 women aged 15 to 19",
+            "scale": {
+              "domainMin": 0
+            },
+            "axis": {
+              "tickCount": 6
+            }
+          },
+          "color": {
+            "field": "place",
+            "type": "nominal",
+            "legend": null,
+            "scale": {
+              "domain": [
+                "Sub-Saharan Africa",
+                "Latin America",
+                "World",
+                "European Union"
+              ],
+              "range": [
+                "#374151",
+                "#8a8f9c",
+                "#2563eb",
+                "#8a8f9c"
+              ]
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2.5
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr === datum.last"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 7,
+              "fontSize": 13,
+              "fontWeight": "bold"
+            },
+            "encoding": {
+              "text": {
+                "field": "lab"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "largest-countries",
+      "title": "In the United States the rate fell from 48 to 12 per 1,000 between 2000 and 2024. In Nigeria it fell from 134 to 84",
+      "description": "Births in a year per 1,000 women aged 15 to 19 in the 20 countries with the most people: 2000 (light) and 2024 (dark). India's own survey for 2019–21 found 43, far above the UN's estimate shown here.",
+      "resources": [
+        "by-country"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": {
+          "step": 26
+        },
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "calculate": "toNumber(datum.births_per_1000_women_15_to_19)",
+            "as": "v"
+          },
+          {
+            "filter": {
+              "field": "country",
+              "oneOf": [
+                "India",
+                "China",
+                "United States",
+                "Indonesia",
+                "Pakistan",
+                "Nigeria",
+                "Brazil",
+                "Bangladesh",
+                "Russia",
+                "Ethiopia",
+                "Mexico",
+                "Japan",
+                "Egypt",
+                "Philippines",
+                "DR Congo",
+                "Vietnam",
+                "Iran",
+                "Türkiye",
+                "Germany",
+                "Thailand"
+              ]
+            }
+          },
+          {
+            "joinaggregate": [
+              {
+                "op": "max",
+                "field": "yr",
+                "as": "last"
+              }
+            ]
+          },
+          {
+            "filter": "datum.yr === 2000 || datum.yr === datum.last"
+          },
+          {
+            "calculate": "datum.yr === 2000 ? datum.v : null",
+            "as": "a"
+          },
+          {
+            "calculate": "datum.yr === 2000 ? null : datum.v",
+            "as": "b"
+          },
+          {
+            "aggregate": [
+              {
+                "op": "max",
+                "field": "a",
+                "as": "a"
+              },
+              {
+                "op": "max",
+                "field": "b",
+                "as": "b"
+              }
+            ],
+            "groupby": [
+              "country"
+            ]
+          },
+          {
+            "calculate": "format(datum.b, '.0f')",
+            "as": "lb"
+          },
+          {
+            "calculate": "format(datum.a, '.0f')",
+            "as": "la"
+          }
+        ],
+        "encoding": {
+          "y": {
+            "field": "country",
+            "type": "nominal",
+            "title": null,
+            "sort": {
+              "field": "b",
+              "op": "max",
+              "order": "descending"
+            },
+            "axis": {
+              "labelFontSize": 12,
+              "ticks": false,
+              "domain": false,
+              "labelPadding": 20
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "rule",
+              "strokeWidth": 3,
+              "color": "#cbd2dd"
+            },
+            "encoding": {
+              "x": {
+                "field": "a",
+                "type": "quantitative",
+                "title": "Births per 1,000 women aged 15 to 19",
+                "scale": {
+                  "domainMin": 0
+                },
+                "axis": {
+                  "tickCount": 6
+                }
+              },
+              "x2": {
+                "field": "b"
+              }
+            }
+          },
+          {
+            "mark": {
+              "type": "point",
+              "filled": true,
+              "size": 110,
+              "opacity": 1,
+              "color": "#93b4f5"
+            },
+            "encoding": {
+              "x": {
+                "field": "a",
+                "type": "quantitative"
+              }
+            }
+          },
+          {
+            "mark": {
+              "type": "point",
+              "filled": true,
+              "size": 110,
+              "opacity": 1,
+              "color": "#1f3a8a"
+            },
+            "encoding": {
+              "x": {
+                "field": "b",
+                "type": "quantitative"
+              },
+              "tooltip": [
+                {
+                  "field": "country",
+                  "title": "Country"
+                },
+                {
+                  "field": "a",
+                  "title": "2000",
+                  "format": ".1f"
+                },
+                {
+                  "field": "b",
+                  "title": "2024",
+                  "format": ".1f"
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "dx": {
+                "expr": "datum.a > datum.b ? 16 : -16"
+              },
+              "fontSize": 12,
+              "color": "#4b5563"
+            },
+            "encoding": {
+              "x": {
+                "field": "a",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "la"
+              }
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "dx": {
+                "expr": "datum.a > datum.b ? -15 : 15"
+              },
+              "fontSize": 12,
+              "color": "#111827"
+            },
+            "encoding": {
+              "x": {
+                "field": "b",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "lb"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
